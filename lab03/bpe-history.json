@@ -1,0 +1,58 @@
+[
+  {
+    "epoch": 1,
+    "train": 8.17752084548067,
+    "valid": 6.242772798280458,
+    "ppl": 514.2825374969049,
+    "bits_byte": 2.8781641433876572,
+    "sample": " you,\n:I::\n I\nUS\n\n\n\n:,\n,,\n; to.\n of the the\n of:,; of theI\n:\n.\n\n the\n of\nI I the to,:"
+  },
+  {
+    "epoch": 2,
+    "train": 6.090441887785,
+    "valid": 6.173505834631018,
+    "ppl": 479.8654896004054,
+    "bits_byte": 2.8462293449352662,
+    "sample": " you,\n:\n::\n I\nUS\n\n\n\n:,\n,\n\n\n to\n\n\n and:\n\n\n,\n of theI\n:\n:\n\n the\n\n\nI I\n\n,:"
+  },
+  {
+    "epoch": 3,
+    "train": 5.927580646379967,
+    "valid": 5.991118044466586,
+    "ppl": 399.8614229534845,
+    "bits_byte": 2.762141389982369,
+    "sample": " you,\n:I::\n I\nUS not\n\n\n:I\n,\n\n:I:\n\n and:\n\n:,\n: theI\n:::\n\n the\n\n\nI I the:,:"
+  },
+  {
+    "epoch": 4,
+    "train": 5.704068006043266,
+    "valid": 5.728646355706292,
+    "ppl": 307.5526695615524,
+    "bits_byte": 2.641131603521397,
+    "sample": "\n\nUS:I::\nIUSUSIUSUS\n:I\nOL:\nUSII\nIIUSUSUS:\n\nUSUSI\n:::\n\nI\nUS\nI IOL:::"
+  },
+  {
+    "epoch": 5,
+    "train": 5.479025527978633,
+    "valid": 5.568346590609164,
+    "ppl": 262.0005467547642,
+    "bits_byte": 2.5672270981030514,
+    "sample": "IN\n\nAndUS::\nIUSUS:\n\n\n:I\nOLI\nCORII\nIIUSUS::\n\n\nIII:\nUS\n\nI\n\n\nIUSOLUMUS:"
+  },
+  {
+    "epoch": 6,
+    "train": 5.338493994194595,
+    "valid": 5.488525184425148,
+    "ppl": 241.9001854912085,
+    "bits_byte": 2.5304262859355964,
+    "sample": "ININUS:I::\nIUSUS:\n\n\nII\nENIN\nCORII\nIIUSUS::\n\nINIII:\nFirst\n\nIUS:\nIUSOLUMUS:"
+  },
+  {
+    "epoch": 7,
+    "train": 5.251846275145601,
+    "valid": 5.447798187668259,
+    "ppl": 232.24623989697199,
+    "bits_byte": 2.511649536321093,
+    "sample": "ININUS:\nTheUS:IUSUS:\n\n\nII\nENIN\nCORII\nIIUSUS:\nIUS:III:\nFirst\n\nIUS:\nIUSOLUMUS:"
+  }
+]

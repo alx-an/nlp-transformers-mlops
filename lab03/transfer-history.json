@@ -1,0 +1,26 @@
+[
+  {
+    "epoch": 1,
+    "train": 6.483525454039742,
+    "valid": 5.787672403696421,
+    "ppl": 326.2527552123016,
+    "bits_byte": 2.668344936497068,
+    "sample": "I will give him to be so\nI do not not be\na to afire, but\nTo to be a little and the heart of the people\nAll the little little and be on\nthe people,\nThe voice.\n\n\nWe"
+  },
+  {
+    "epoch": 2,
+    "train": 5.678158606746956,
+    "valid": 5.314930271457982,
+    "ppl": 203.35033331222374,
+    "bits_byte": 2.45039219369469,
+    "sample": "My hair on his hair, and the face of the heart.\n\nLabot,\nAa of the most of the city, with us,\nThis the other and have be together\nthe people,\nThe own life and with it,"
+  },
+  {
+    "epoch": 3,
+    "train": 5.34877189562635,
+    "valid": 5.168400687140387,
+    "ppl": 175.63371948002018,
+    "bits_byte": 2.3828362839802497,
+    "sample": "My hair of their people,\nI can not like so he has his own life\nFor that\nTo the city, that I have to get you,\nAll the other or to be not\nthe people, who he can come to his, from"
+  }
+]

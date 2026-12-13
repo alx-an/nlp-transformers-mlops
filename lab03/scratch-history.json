@@ -1,0 +1,58 @@
+[
+  {
+    "epoch": 1,
+    "train": 2.95442166734249,
+    "valid": 2.544437212821765,
+    "ppl": 12.736058378388375,
+    "bits_byte": 3.6708469487912967,
+    "sample": "IUS:\nIUS:\nIUS:\nA:\nS: canor ar hinses tote tete mells"
+  },
+  {
+    "epoch": 2,
+    "train": 2.4980437068459604,
+    "valid": 2.393327207646818,
+    "ppl": 10.94986587847958,
+    "bits_byte": 3.4528412936966952,
+    "sample": "IUS:\n\n\nANongr tator icanor ar hiouly tote terat hels"
+  },
+  {
+    "epoch": 3,
+    "train": 2.3994207027110646,
+    "valid": 2.335603567270132,
+    "ppl": 10.335696335156925,
+    "bits_byte": 3.3695636839831926,
+    "sample": "Ired fit angrot tor icenor ar hin\nSe tote t be y hes"
+  },
+  {
+    "epoch": 4,
+    "train": 2.327163904732385,
+    "valid": 2.268423748831464,
+    "ppl": 9.66415566547704,
+    "bits_byte": 3.2726436930739045,
+    "sample": "Ired fo tongrot to you ber ar hinses tothenethome ss"
+  },
+  {
+    "epoch": 5,
+    "train": 2.265718063026148,
+    "valid": 2.228067675207415,
+    "ppl": 9.281913068800499,
+    "bits_byte": 3.2144221857867397,
+    "sample": "Ined fitto yoututo in certhe ne ouly hothowers m h s"
+  },
+  {
+    "epoch": 6,
+    "train": 2.2159031011610937,
+    "valid": 2.1990572285448384,
+    "ppl": 9.01650898386158,
+    "bits_byte": 3.1725689582526666,
+    "sample": "Ined fit angrot to you ber ar hin\nMourse tiers m has"
+  },
+  {
+    "epoch": 7,
+    "train": 2.1872560664348493,
+    "valid": 2.183978512755826,
+    "ppl": 8.881571506114938,
+    "bits_byte": 3.150814969760884,
+    "sample": "Ined fitto you, to you ber ar hin\nMourse tiers me se"
+  }
+]

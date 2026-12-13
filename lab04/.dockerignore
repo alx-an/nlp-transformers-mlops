@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!main.py
+!model/
+!model/*
+!static/
+!static/*

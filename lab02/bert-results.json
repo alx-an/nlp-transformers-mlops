@@ -1,0 +1,46 @@
+{
+  "model": "google/bert_uncased_L-2_H-128_A-2",
+  "dataset": "cornell-movie-review-data/rotten_tomatoes",
+  "train": 1200,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6903347146511077,
+      "accuracy": 0.6375,
+      "f1": 0.5193370165745856,
+      "count": 240
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6770314979553222,
+      "accuracy": 0.6708333333333333,
+      "f1": 0.694980694980695,
+      "count": 240
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6475626575946808,
+      "accuracy": 0.6708333333333333,
+      "f1": 0.694980694980695,
+      "count": 240
+    },
+    {
+      "epoch": 4,
+      "loss": 0.5951200377941132,
+      "accuracy": 0.7,
+      "f1": 0.7073170731707317,
+      "count": 240
+    }
+  ],
+  "test": {
+    "accuracy": 0.7,
+    "f1": 0.7087378640776699,
+    "count": 400
+  },
+  "examples": {
+    "The last scene made the whole film worth watching.": 0.4416116178035736,
+    "The jokes fall flat and the story drags.": 0.31587398052215576,
+    "Beautiful images barely hide a painfully dull story.": 0.6003649234771729,
+    "A tender and surprisingly funny little adventure.": 0.588843584060669
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "peak_mib": 951.1796875,
+  "initial_ppl": 50609.79513040877,
+  "causal_delta": 0.0,
+  "selected_epoch": 7,
+  "experiment": "bpe",
+  "parameters": 3470865,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "threads": 3,
+  "torch": "2.14.1+cpu",
+  "pilot_seconds": 1.3047931000000972,
+  "seconds": 102.5666384000001,
+  "chars": [
+    66221,
+    7507
+  ],
+  "windows": [
+    311,
+    37
+  ],
+  "vocab": 50257,
+  "batch": 8,
+  "lr": 0.002,
+  "epochs": 7,
+  "context": 64,
+  "history": [
+    {
+      "epoch": 1,
+      "train": 8.17752084548067,
+      "valid": 6.242772798280458,
+      "ppl": 514.2825374969049,
+      "bits_byte": 2.8781641433876572,
+      "sample": " you,\n:I::\n I\nUS\n\n\n\n:,\n,,\n; to.\n of the the\n of:,; of theI\n:\n.\n\n the\n of\nI I the to,:"
+    },
+    {
+      "epoch": 2,
+      "train": 6.090441887785,
+      "valid": 6.173505834631018,
+      "ppl": 479.8654896004054,
+      "bits_byte": 2.8462293449352662,
+      "sample": " you,\n:\n::\n I\nUS\n\n\n\n:,\n,\n\n\n to\n\n\n and:\n\n\n,\n of theI\n:\n:\n\n the\n\n\nI I\n\n,:"
+    },
+    {
+      "epoch": 3,
+      "train": 5.927580646379967,
+      "valid": 5.991118044466586,
+      "ppl": 399.8614229534845,
+      "bits_byte": 2.762141389982369,
+      "sample": " you,\n:I::\n I\nUS not\n\n\n:I\n,\n\n:I:\n\n and:\n\n:,\n: theI\n:::\n\n the\n\n\nI I the:,:"
+    },
+    {
+      "epoch": 4,
+      "train": 5.704068006043266,
+      "valid": 5.728646355706292,
+      "ppl": 307.5526695615524,
+      "bits_byte": 2.641131603521397,
+      "sample": "\n\nUS:I::\nIUSUSIUSUS\n:I\nOL:\nUSII\nIIUSUSUS:\n\nUSUSI\n:::\n\nI\nUS\nI IOL:::"
+    },
+    {
+      "epoch": 5,
+      "train": 5.479025527978633,
+      "valid": 5.568346590609164,
+      "ppl": 262.0005467547642,
+      "bits_byte": 2.5672270981030514,
+      "sample": "IN\n\nAndUS::\nIUSUS:\n\n\n:I\nOLI\nCORII\nIIUSUS::\n\n\nIII:\nUS\n\nI\n\n\nIUSOLUMUS:"
+    },
+    {
+      "epoch": 6,
+      "train": 5.338493994194595,
+      "valid": 5.488525184425148,
+      "ppl": 241.9001854912085,
+      "bits_byte": 2.5304262859355964,
+      "sample": "ININUS:I::\nIUSUS:\n\n\nII\nENIN\nCORII\nIIUSUS::\n\nINIII:\nFirst\n\nIUS:\nIUSOLUMUS:"
+    },
+    {
+      "epoch": 7,
+      "train": 5.251846275145601,
+      "valid": 5.447798187668259,
+      "ppl": 232.24623989697199,
+      "bits_byte": 2.511649536321093,
+      "sample": "ININUS:\nTheUS:IUSUS:\n\n\nII\nENIN\nCORII\nIIUSUS:\nIUS:III:\nFirst\n\nIUS:\nIUSOLUMUS:"
+    }
+  ],
+  "samples": {
+    "greedy": {
+      "token_d1": 0.04487179487179488,
+      "token_d2": 0.05228758169934641,
+      "example": "IUS:\n\n\nIUS:\n\nIUS:\nIUS:\nIUS:\nIUS:\n\n\nIUS:\n\nIUS:\nIUS:\nIUS:\nIUS:\nIUS",
+      "distinct1": 0.11538461538461539,
+      "distinct2": 0.09090909090909091,
+      "outputs": [
+        "IUS:\n\n\nIUS:\n\nIUS:\nIUS:\nIUS:\nIUS:\n\n\nIUS:\n\nIUS:\nIUS:\nIUS:\nIUS:\nIUS",
+        "IUS:\n\n\nIUS:\n\nIUS:\nIUS:\nIUS:\nIUS:\n\n\nIUS:\n\nIUS:\nIUS:\nIUS:\nIUS:\nIUS",
+        "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        ",\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        ",\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      ]
+    },
+    "temperature": {
+      "token_d1": 0.657051282051282,
+      "token_d2": 0.9052287581699346,
+      "example": "Are to\nERIUS:\n\nMENUS:\nIUS:\n\nMARUS:\n\n\n hand you;\nTo life:\n voices?ICIIUSUS: Mar\n\nBRIA: but:\n had: us",
+      "distinct1": 0.5436241610738255,
+      "distinct2": 0.6853146853146853,
+      "outputs": [
+        "Are to\nERIUS:\n\nMENUS:\nIUS:\n\nMARUS:\n\n\n hand you;\nTo life:\n voices?ICIIUSUS: Mar\n\nBRIA: but:\n had: us",
+        "WUS:\nFor N towardacly, I choice.\n\n be abbrevi act\n\nThemaster in'\n Gaul him so MarVAL' Recon, yourfor it says\nB good but at\n ' virtuous this a Hob isap, I",
+        "\nFirstIUS:.\nThegro. give, only, are soldier;\nMARUS: the\nan hand you;\nvice life:\n voices?\n\nYet an 'Your Mar\n\nBR\nBecause but you their had! us",
+        "\nBRMENWhere, your towardacly,-- choiceus herest be abbrevi act\n power us than\nVAL\n Gaul him so MarVAL' Recon, your conf:\nAs\n place, at\n ' virtuous this a Hob isap, I",
+        ",\ncius, MarAnd for fight,\n give, only, are\nCORUSGUS: the\n\n hand you\nCORIUS:\n voices?ICIIUSUS: Mar\n\nBRIA: but:\n had: us",
+        ":\nMENWhere,\nHisacly, I choice.\nEN be abbrevi act\n\nThemaster in'\n Gaul him so MarVAL' Recon, yourfor it says\nB good but at\n ' virtuous this a Hob isap, I"
+      ]
+    },
+    "top-k": {
+      "token_d1": 0.266025641025641,
+      "token_d2": 0.5588235294117646,
+      "example": "\nIIUS:US:\nININUS:\nIUS:IUS:\nII\nIUS:\nCORIUS:\nIUM:\nIUSUS:IIA::\n\nUS:\nIUS:",
+      "distinct1": 0.726027397260274,
+      "distinct2": 0.9104477611940298,
+      "outputs": [
+        "\nIIUS:US:\nININUS:\nIUS:IUS:\nII\nIUS:\nCORIUS:\nIUM:\nIUSUS:IIA::\n\nUS:\nIUS:",
+        "ENUS:\nI:\nIININI:IUS:IUS:\nIII\n\n\nUS:US:\nUS:IUSUS:US:\nIUSUMIIA:USUS:\nIUS:",
+        "\nFirstIUS:\n\nThecius.\n\n\nIUS:\n\nMARUS: the\nTo I you;\nTo and you\nIUM:\nIUSUS: I\n\nBRIA:::\nMENIN",
+        "\nBRMENAnd,\nFirstI:\nI:\nFirstUS:\nMEN\nIIUS\n\n\nTheThAnd.\nHe hisMENIUS:\nTheHe theThat of\nFirst: theSBRIOLUS:",
+        ",\ncius, you.\nThecius.\n\n\nIUS:\n\nMARUS: the\n\n\n\n\nCORIUS:\nIUM:\nIUSUS: I\n\nBRIA:\nENIUS::",
+        ":\nMENINIUS:\nININI:\nIUS:\nMENIUS:\n\n\n\n\nINUS:\nMENIIUS::\nThe\nIUS:\nFirst: the\nBRIOLUS:"
+      ]
+    },
+    "top-p": {
+      "token_d1": 0.5865384615384616,
+      "token_d2": 0.823529411764706,
+      "example": "Are to\nERIUS:\n\nMENUS:\nIUS:\n\nMARUS:\n\n\nNo you:\nTo life:\n voices?ICIIUSUS:\n\n\nBRIA:\nUTUS:\nN",
+      "distinct1": 0.6739130434782609,
+      "distinct2": 0.9090909090909091,
+      "outputs": [
+        "Are to\nERIUS:\n\nMENUS:\nIUS:\n\nMARUS:\n\n\nNo you:\nTo life:\n voices?ICIIUSUS:\n\n\nBRIA:\nUTUS:\nN",
+        "WUS:\nFor better, he such, I\nIUS:\nThere of\nIIUS\nVAL\n\nThAnd MarVAL' with to your\nIUS:\n place, at\n ': theWhen:\nWeUS:",
+        "\nFirstIUS:.\nThe finger.\n fault only, are soldier;\nMARUS: the\nan hand you;\nTo life:\n voices?\n\nYet an 'Your Mar\n\nBRIA:\ncius their had!\n",
+        "\nBRMENWhere, your toward such such hearts-- choiceus herest beThere act you with us than\nVAL\nOf him so MarVAL' willing,\nfor it him:\n place, at\n ' virtuous this a Hob is\nAnd guess",
+        ",\ncius, MarAnd for fight,\n give,\nIUS:\n\n\n\nWhich the\n\nNo you;\nTo life:\n voices?\n\nIUSUS:\n\n\nBRIA:\ncius their had:\n",
+        ":\nMENWhere,\nHis he such hearts--TheHe herest beThere of\n\nThemaster in'\nOf him so MarVAL'\nENUS::\nAs and good but at\n ' l this aOf is in\n\n"
+      ]
+    }
+  },
+  "prompt": "First Citizen:\n"
+}

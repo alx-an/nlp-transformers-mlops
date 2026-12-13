@@ -1,0 +1,116 @@
+{
+  "peak_mib": 1012.46484375,
+  "initial_ppl": 5737.240986512835,
+  "causal_delta": 0.0,
+  "selected_epoch": 3,
+  "experiment": "transfer",
+  "parameters": 3745984,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "threads": 3,
+  "torch": "2.14.1+cpu",
+  "pilot_seconds": 1.5794323000000077,
+  "seconds": 72.63111329999992,
+  "chars": [
+    66221,
+    7507
+  ],
+  "windows": [
+    311,
+    37
+  ],
+  "vocab": 50257,
+  "batch": 8,
+  "lr": 8e-05,
+  "epochs": 3,
+  "context": 64,
+  "history": [
+    {
+      "epoch": 1,
+      "train": 6.483525454039742,
+      "valid": 5.787672403696421,
+      "ppl": 326.2527552123016,
+      "bits_byte": 2.668344936497068,
+      "sample": "I will give him to be so\nI do not not be\na to afire, but\nTo to be a little and the heart of the people\nAll the little little and be on\nthe people,\nThe voice.\n\n\nWe"
+    },
+    {
+      "epoch": 2,
+      "train": 5.678158606746956,
+      "valid": 5.314930271457982,
+      "ppl": 203.35033331222374,
+      "bits_byte": 2.45039219369469,
+      "sample": "My hair on his hair, and the face of the heart.\n\nLabot,\nAa of the most of the city, with us,\nThis the other and have be together\nthe people,\nThe own life and with it,"
+    },
+    {
+      "epoch": 3,
+      "train": 5.34877189562635,
+      "valid": 5.168400687140387,
+      "ppl": 175.63371948002018,
+      "bits_byte": 2.3828362839802497,
+      "sample": "My hair of their people,\nI can not like so he has his own life\nFor that\nTo the city, that I have to get you,\nAll the other or to be not\nthe people, who he can come to his, from"
+    }
+  ],
+  "samples": {
+    "greedy": {
+      "token_d1": 0.2884615384615385,
+      "token_d2": 0.41830065359477125,
+      "example": "I am not a man,\nI am not to the country,\nI am not a man,\nThe people,\nThe people,\nAnd the people,\nAnd the people,\nAnd the people,\nThe former former former former former former",
+      "distinct1": 0.1377551020408163,
+      "distinct2": 0.20526315789473684,
+      "outputs": [
+        "I am not a man,\nI am not to the country,\nI am not a man,\nThe people,\nThe people,\nAnd the people,\nAnd the people,\nAnd the people,\nThe former former former former former former",
+        "I am not a man,\nI am not to the country,\nI am not a man,\nThe people,\nThe people,\nAnd the people,\nAnd the people,\nAnd the people,\nThe former former former former former former",
+        "\nI will be so\nAnd, the people,\nAnd, the people,\nAnd the people,\nAnd have the heart of the people.\n\nFirstar:\nI am not a little.\n\nFirst marriage,\nLary:",
+        "\nI will be so\nAnd, the people,\nAnd, the people,\nAnd the people,\nAnd have the heart of the people.\n\nFirstar:\nI am not a little.\n\nFirst marriage,\nLary:",
+        "\nAnd, thank you,\nAnd, thank you,\nAnd, thank you,\nAnd, thank you, sir,\nAnd, thank you, sir,\nAnd, the former former former former former former former former former former former former former former",
+        "\nAnd, thank you,\nAnd, thank you,\nAnd, thank you,\nAnd, thank you, sir,\nAnd, thank you, sir,\nAnd, the former former former former former former former former former former former former former former"
+      ]
+    },
+    "temperature": {
+      "token_d1": 0.8141025641025642,
+      "token_d2": 0.9803921568627452,
+      "example": "Are they're to show us for our... 'mer fault only, than his parents,\nResomed were come\nNo dangerous;\nTo life:\nJust a vendor, holy, to Marius.\n\nBecause but warmth, ready for us",
+      "distinct1": 0.5404040404040404,
+      "distinct2": 0.7760416666666666,
+      "outputs": [
+        "Are they're to show us for our... 'mer fault only, than his parents,\nResomed were come\nNo dangerous;\nTo life:\nJust a vendor, holy, to Marius.\n\nBecause but warmth, ready for us",
+        "Wooli, but Fondacly impress--it would take his be croash Danny with us than\nAt me your questions so.\n\nHelp me vows; but says what I please see at the ' Tin this truly - we don't guess",
+        "\nI attend, so.\n\nFirstufhinuse me, are I had gone,\nWhich the public who hand you have on, and you\nI will join herself,\nMaybe to Marius muffity with this but warmth\nthat for us",
+        "\nI can say, Nondacly impress--it would take your be croash Danny.\n\nLike their only grow: so with points'-in vows; but says:\nI can be done ' Tin this a worldlyap,\n",
+        "\nLoenix blows.\n\nFirstital give you only, than his hairot\nResomed for his ship hand.\n\nIntroduimgy:\nYour guys, my friends, to give\nwe stonds but you their ready! you",
+        "\nAnd, say, Nondacly impress--it would take your be croash Danny with us than\nAt me your questions so.\n\nHelp me vows; but says what I please see at it ' Tin this truly - we don't guess"
+      ]
+    },
+    "top-k": {
+      "token_d1": 0.6282051282051282,
+      "token_d2": 0.8823529411764706,
+      "example": "The good friends, you know\nThe great friends that they were, they were and both the time, the people that, we have\nTo your bad purpose, who have no one of the bad day\nThat's not like you be\nThe best,",
+      "distinct1": 0.505,
+      "distinct2": 0.8814432989690721,
+      "outputs": [
+        "The good friends, you know\nThe great friends that they were, they were and both the time, the people that, we have\nTo your bad purpose, who have no one of the bad day\nThat's not like you be\nThe best,",
+        "That, our own friends,\nI are a man,\nThis, and the town\nWe are not in their own.\n\n Many people:\nOur former former former former former former former former former former former habitat, the life is in their bad",
+        "\nI do be so.\n\nFirstufhinuse me,\nAnd in the country.\n\nFirstufid:\nI am not not a country?\n\n\nGet mine to the city.\n\nFirstufus:\nWe have",
+        "\nI can say, I can be so a little one.\n\nFirst Corajidi,\nLike the others:\nAnd with my good former formerest; but in my heart, but of the most.\n\nNow, thank you,",
+        "\nLOW, you're not to the 'y;\nThis are to your own.\n\n tantped:\nSICINI means you\nI will be not very special, to the city.\n\nFirst rightful:\nThat's you",
+        "\nAnd, the voice,\nTo are a little voice,\nWhat's afire for my wife,\nTo give your own life.\n\nFirst marriage:\nI'll come and our bad voice, that I should be not to the former former"
+      ]
+    },
+    "top-p": {
+      "token_d1": 0.7564102564102564,
+      "token_d2": 0.9607843137254902,
+      "example": "Are they're to show us for our... 'mer fault were, than his parents,\n\nWhich the public who hand you have\nTo life:\nI will join us,\nMaybe to Marius.\n\nBecause but you have had many us",
+      "distinct1": 0.5714285714285714,
+      "distinct2": 0.8730964467005076,
+      "outputs": [
+        "Are they're to show us for our... 'mer fault were, than his parents,\n\nWhich the public who hand you have\nTo life:\nI will join us,\nMaybe to Marius.\n\nBecause but you have had many us",
+        "Wooli, but Fondacly, I'd, here, be croash; with us than\nAt me your questions that are like the former formerest; but what he knew to fly at\n 'Gice Elline;\nAnd guess",
+        "\nI attend, so.\n\nFirstufhinuse me, are I had gone,\nWhich the public who I see\nrat, life:\nI will join herself,\nMaybe to give him his st former former former surroundings\nthat for us",
+        "\nI can say, Nondacly, I shall be here to be alone.\n\nFirstason in their me:\nAnd with love: with our vows; but says:\nI can be done ' Tin this a life is in\nending",
+        "\nLoenix blows.\n\nFirstital give you not, than his hairot\nResomed for his ship, you have on\".\n\nSome voices?\n\nYOUVoice:\nI am not stond him but you have had so you",
+        "\nAnd, say, Nondacly, I shall be here to be croash\nHave us to the kindness\nOr let us know\n' with our vows; but says what I please see\nI 'a this truly - we don't guess"
+      ]
+    }
+  },
+  "prompt": "First Citizen:\n"
+}

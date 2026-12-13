@@ -1,0 +1,468 @@
+{
+  "1": {
+    "text": "Dr. Green can't attend today. She'll join the 3.30 train!",
+    "sentence": [
+      "Dr. Green can't attend today.",
+      "She'll join the 3.30 train!"
+    ],
+    "word": [
+      "Dr.",
+      "Green",
+      "ca",
+      "n't",
+      "attend",
+      "today",
+      ".",
+      "She",
+      "'ll",
+      "join",
+      "the",
+      "3.30",
+      "train",
+      "!"
+    ],
+    "punct": [
+      "Dr",
+      ".",
+      "Green",
+      "can",
+      "'",
+      "t",
+      "attend",
+      "today",
+      ".",
+      "She",
+      "'",
+      "ll",
+      "join",
+      "the",
+      "3",
+      ".",
+      "30",
+      "train",
+      "!"
+    ]
+  },
+  "2": [
+    [
+      "calves",
+      "calv",
+      "calv",
+      "calv"
+    ],
+    [
+      "studies",
+      "studi",
+      "study",
+      "studi"
+    ],
+    [
+      "studying",
+      "studi",
+      "study",
+      "studi"
+    ],
+    [
+      "running",
+      "run",
+      "run",
+      "run"
+    ],
+    [
+      "better",
+      "better",
+      "bet",
+      "better"
+    ],
+    [
+      "leaves",
+      "leav",
+      "leav",
+      "leav"
+    ],
+    [
+      "relational",
+      "relat",
+      "rel",
+      "relat"
+    ],
+    [
+      "went",
+      "went",
+      "went",
+      "went"
+    ]
+  ],
+  "3": [
+    [
+      "calves",
+      "calf",
+      "calve"
+    ],
+    [
+      "studies",
+      "study",
+      "study"
+    ],
+    [
+      "studying",
+      "studying",
+      "study"
+    ],
+    [
+      "running",
+      "running",
+      "run"
+    ],
+    [
+      "better",
+      "better",
+      "better"
+    ],
+    [
+      "leaves",
+      "leaf",
+      "leave"
+    ],
+    [
+      "relational",
+      "relational",
+      "relational"
+    ],
+    [
+      "went",
+      "went",
+      "go"
+    ]
+  ],
+  "4": [
+    "The Fulton County Grand Jury said Friday an invest",
+    "Allen Jr. . `` Only a relative handful of such rep",
+    "them the Atlanta and Fulton County purchasing depa",
+    "Georgia's automobile title law was also recommende",
+    "welfare departments of all the counties in the sta",
+    "under fire for its practices in the appointment of",
+    "that when the new management takes charge Jan. 1 t",
+    "'' . ( 2 ) Fulton legislators `` work with city of",
+    "2 , 1913 . They have a son , William Berry Jr. , a",
+    "Aj . Henry L. Bowden was listed on the petition as"
+  ],
+  "5": {
+    "shape": [
+      10,
+      400
+    ],
+    "nonzero": 618,
+    "top": [
+      [
+        "the",
+        82,
+        [
+          10,
+          8,
+          7,
+          11,
+          8,
+          9,
+          10,
+          8,
+          6,
+          5
+        ]
+      ],
+      [
+        "of",
+        36,
+        [
+          5,
+          6,
+          4,
+          3,
+          5,
+          3,
+          3,
+          2,
+          2,
+          3
+        ]
+      ],
+      [
+        "and",
+        27,
+        [
+          1,
+          5,
+          3,
+          1,
+          0,
+          7,
+          2,
+          4,
+          4,
+          0
+        ]
+      ],
+      [
+        "jury",
+        18,
+        [
+          3,
+          3,
+          2,
+          3,
+          1,
+          3,
+          2,
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        "in",
+        18,
+        [
+          3,
+          1,
+          1,
+          2,
+          3,
+          3,
+          1,
+          1,
+          0,
+          3
+        ]
+      ]
+    ]
+  },
+  "6": {
+    "classes": [
+      "comp.graphics",
+      "rec.autos",
+      "rec.sport.hockey",
+      "sci.space",
+      "talk.politics.guns"
+    ],
+    "count": 2917,
+    "examples": [
+      [
+        "The spacecraft reached lunar orbit.",
+        "sci.space"
+      ],
+      [
+        "The goalie stopped the puck.",
+        "rec.sport.hockey"
+      ],
+      [
+        "This rendering algorithm shades polygons.",
+        "comp.graphics"
+      ],
+      [
+        "My car needs a new transmission.",
+        "rec.autos"
+      ],
+      [
+        "The proposed gun law restricts firearms.",
+        "talk.politics.guns"
+      ]
+    ],
+    "test": {
+      "count": 1942,
+      "accuracy": 0.868692070030896,
+      "macro_f1": 0.8684754338837475,
+      "confusion": [
+        [
+          337,
+          12,
+          7,
+          22,
+          11
+        ],
+        [
+          4,
+          328,
+          31,
+          15,
+          18
+        ],
+        [
+          1,
+          2,
+          376,
+          4,
+          16
+        ],
+        [
+          17,
+          11,
+          21,
+          319,
+          26
+        ],
+        [
+          0,
+          10,
+          17,
+          10,
+          327
+        ]
+      ]
+    }
+  },
+  "7": [
+    {
+      "n": 1,
+      "accuracy": 0.739760554505356,
+      "probes": {
+        "Ilariona": "female",
+        "Marvik": "male",
+        "Terenia": "female",
+        "Alverik": "male"
+      },
+      "train": 6357,
+      "test": 1587
+    },
+    {
+      "n": 2,
+      "accuracy": 0.7775677378701953,
+      "probes": {
+        "Ilariona": "female",
+        "Marvik": "male",
+        "Terenia": "female",
+        "Alverik": "male"
+      },
+      "train": 6357,
+      "test": 1587
+    },
+    {
+      "n": 3,
+      "accuracy": 0.7706364209199748,
+      "probes": {
+        "Ilariona": "female",
+        "Marvik": "female",
+        "Terenia": "female",
+        "Alverik": "male"
+      },
+      "train": 6357,
+      "test": 1587
+    },
+    {
+      "n": 4,
+      "accuracy": 0.7227473219911783,
+      "probes": {
+        "Ilariona": "female",
+        "Marvik": "female",
+        "Terenia": "female",
+        "Alverik": "male"
+      },
+      "train": 6357,
+      "test": 1587
+    },
+    {
+      "n": 5,
+      "accuracy": 0.684940138626339,
+      "probes": {
+        "Ilariona": "female",
+        "Marvik": "female",
+        "Terenia": "female",
+        "Alverik": "female"
+      },
+      "train": 6357,
+      "test": 1587
+    }
+  ],
+  "8": {
+    "train": 1600,
+    "test": 400,
+    "accuracy": 0.7575,
+    "words": [
+      "ludicrous",
+      "astounding",
+      "gripping",
+      "avoids",
+      "slip",
+      "outstanding",
+      "affecting",
+      "annual",
+      "symbol",
+      "unintentional",
+      "marvelous",
+      "stupidity",
+      "sucks",
+      "mulan",
+      "taxi",
+      "tribute",
+      "warns",
+      "insulting",
+      "addresses",
+      "bothered"
+    ],
+    "examples": [
+      [
+        "A charming and beautiful film with wonderful performances.",
+        "pos",
+        0.930598756231755,
+        0.06940124376824515
+      ],
+      [
+        "The boring plot and awful acting ruined the evening.",
+        "neg",
+        0.03570474891531551,
+        0.9642952510846844
+      ],
+      [
+        "A slow opening leads to a delightful final scene.",
+        "pos",
+        0.9150758893813704,
+        0.08492411061862952
+      ]
+    ]
+  },
+  "9": [
+    [
+      [
+        "mathemat",
+        0.02673249877989292
+      ],
+      [
+        "set",
+        0.026606407016515732
+      ],
+      [
+        "structur",
+        0.026606068015098572
+      ],
+      [
+        "formul",
+        0.026602132245898247
+      ],
+      [
+        "eastern",
+        0.01595466397702694
+      ]
+    ],
+    [
+      [
+        "empir",
+        0.04593127220869064
+      ],
+      [
+        "expand",
+        0.03279893472790718
+      ],
+      [
+        "call",
+        0.019905027002096176
+      ],
+      [
+        "time",
+        0.019880574196577072
+      ],
+      [
+        "histor",
+        0.019836125895380974
+      ]
+    ]
+  ]
+}

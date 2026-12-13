@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.tmp
+*.log
+*-checkpoint.pt
+*-epoch-*.pt
+*-best.pt
+lab02/reviews/
